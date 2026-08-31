@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --text-main: #2A1454;
+    --text-muted: #736789;
+    --text-dark: #140C1C;
+    --bg-page: #FFFFFF;
+    --bg-light: #F6F3FE;
+    --bg-card: #FFFFFF;
+    --primary: #8750F7;
+    --primary-dark: #2A1454;
+    --primary-hover: #783BF6;
+    --primary-light: #EDE8FD;
+    --accent: #8750F7;
+    --border-subtle: #E8DFFA;
+    --border-light: rgba(135, 80, 247, 0.15);
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #FFFFFF;
+    color: #2A1454;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+    color: #2A1454;
+  }
+}
+
+/* Purple Gradient Text Utility */
+.text-purple-gradient {
+  background: linear-gradient(90deg, #8750F7 0%, #2A1454 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-purple-light-gradient {
+  background: linear-gradient(90deg, #8750F7 0%, #9E74F9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Purple Button Gradient */
+.btn-purple-gradient {
+  background: linear-gradient(90deg, #8750F7 0%, #2A1454 100%);
+  color: #FFFFFF;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-purple-gradient:hover {
+  background: linear-gradient(90deg, #2A1454 0%, #8750F7 100%);
+  box-shadow: 0 10px 25px -5px rgba(135, 80, 247, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Soft Ambient Purple Glow */
+.purple-glow-sphere {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(135, 80, 247, 0.12) 0%, rgba(246, 243, 254, 0) 70%);
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Clean Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F3FE;
+}
+::-webkit-scrollbar-thumb {
+  background: #8750F7;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2A1454;
+}
