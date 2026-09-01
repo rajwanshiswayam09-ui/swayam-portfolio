@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDownToLine, Github, Linkedin, Twitter, Dribbble, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ArrowDownToLine, Github, Linkedin, Twitter, Sparkles, CheckCircle2 } from 'lucide-react';
 import { PERSONAL_INFO, HERO_STATS } from '../data/portfolioData';
 import profilePhoto from '../assets/images/swayam.jpg';
 
@@ -57,7 +57,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               {/* Social Icon Links */}
               <div className="flex items-center gap-3">
                 <a
-                  href="https://linkedin.com"
+                  href={PERSONAL_INFO.socialLinks.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
@@ -67,7 +67,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
                 </a>
 
                 <a
-                  href="https://github.com"
+                  href={PERSONAL_INFO.socialLinks.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
@@ -77,17 +77,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
                 </a>
 
                 <a
-                  href="https://dribbble.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Dribbble"
-                  className="w-11 h-11 rounded-full border border-[#2A1454] bg-[#140b24]/80 flex items-center justify-center text-[#8750F7] hover:text-white hover:border-[#8750F7] hover:bg-[#8750F7]/20 transition-all duration-300 group"
-                >
-                  <Dribbble className="w-4 h-4 group-hover:scale-110 transition-transform" />
-                </a>
-
-                <a
-                  href="https://twitter.com"
+                  href={PERSONAL_INFO.socialLinks.twitter}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Twitter / X"

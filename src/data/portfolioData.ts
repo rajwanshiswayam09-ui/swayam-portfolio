@@ -19,7 +19,8 @@ export interface WorkProject {
   category: 'UI/UX' | 'Web Design' | 'Front-End' | 'Branding';
   tagline: string;
   description: string;
-  imageTheme: string;
+  coverImage: string;
+  imageTheme?: string;
   liveUrl: string;
   tags: string[];
   metrics?: string;
@@ -72,10 +73,9 @@ export const PERSONAL_INFO = {
   aboutBrief: 'I break down complex user experience problems to create integrity-focused solutions that connect millions of people through clean design and responsive code.',
   profileImage: '/assets/profile.jpg',
   socialLinks: {
-    github: 'https://github.com',
-    linkedin: 'https://linkedin.com',
-    twitter: 'https://twitter.com',
-    dribbble: 'https://dribbble.com'
+    github: 'https://github.com/rajwanshiswayam09-ui',
+    linkedin: 'https://www.linkedin.com/in/swayam-rajwanshi-b835b5348/',
+    twitter: 'https://x.com/rajwanshiswayam'
   }
 };
 
@@ -127,70 +127,160 @@ export const QUALITY_SERVICES: ServiceItem[] = [
 
 export const RECENT_WORKS: WorkProject[] = [
   {
-    id: 'rgb-webtech',
-    title: 'RGB Web Tech',
-    category: 'Web Design',
-    tagline: 'Agency & Digital Marketing Platform',
-    description: 'Full corporate redesign focusing on service discovery, clean hierarchy, interactive showcases, and high-performance front-end execution.',
-    imageTheme: 'agency',
-    liveUrl: 'https://www.rgbwebtech.com/?utm_source=chatgpt.com',
-    tags: ['UI/UX Design', 'Front-End', 'SEO'],
-    metrics: 'Core Web Vitals 95+'
-  },
-  {
     id: 'all-success-path',
     title: 'All Success Path',
     category: 'UI/UX',
-    tagline: 'Top Colleges & Career Discovery Portal',
-    description: 'Comprehensive educational portal engineered for frictionless exam lookup, high-readability catalog grids, and responsive search filters.',
+    tagline: 'Calm Academic Workspace & 80+ Tools',
+    description: 'One calm workspace for planning, calculating, creating and understanding — built for every learner and educator with 80+ focused academic tools.',
+    coverImage: '/images/projects/allsuccesspath.webp',
     imageTheme: 'portal',
-    liveUrl: 'https://www.allsuccesspath.com/?utm_source=chatgpt.com',
-    tags: ['Information Architecture', 'Figma', 'UI/UX'],
-    metrics: '10K+ Monthly Students'
+    liveUrl: 'https://www.allsuccesspath.com',
+    tags: ['Academic UI', 'Study Workspace', 'UI/UX'],
+    metrics: '80+ Academic Tools'
   },
   {
-    id: 'fitness-goal-4u',
-    title: 'Fitness Goal 4U',
-    category: 'Front-End',
-    tagline: 'Health & Transformational Fitness Platform',
-    description: 'Mobile-first wellness experience with responsive workout cards, trainer inquiry flows, and lightning-fast asset loading.',
-    imageTheme: 'mobile',
-    liveUrl: 'https://www.fitnessgoal4u.com/?utm_source=chatgpt.com',
-    tags: ['Mobile-First', 'CSS Grid', 'Conversion UX'],
-    metrics: '100% Touch Friendly'
-  },
-  {
-    id: 'web-jeevan',
-    title: 'Web Jeevan',
-    category: 'Branding',
-    tagline: 'SaaS Tools & Digital Business Hub',
-    description: 'Modern software tools marketplace featuring intuitive comparison tables, modular component systems, and clear pricing tiers.',
-    imageTheme: 'saas',
-    liveUrl: 'https://www.webjeevan.com/?utm_source=chatgpt.com',
-    tags: ['SaaS UI/UX', 'Component Tokens', 'Design System'],
-    metrics: '40% Higher Conversion'
-  },
-  {
-    id: 'vedaayan',
-    title: 'Vedaayan',
+    id: 'rgb-webtech',
+    title: 'RGB Web Tech',
     category: 'Web Design',
-    tagline: 'Vedic Astrology & Editorial Insights Portal',
-    description: 'Harmonious content-first editorial experience featuring high-comfort typography for long-form astrological readings and daily horoscopes.',
-    imageTheme: 'editorial',
-    liveUrl: 'https://www.vedaayan.com/?utm_source=chatgpt.com',
-    tags: ['Editorial UI', 'Typography', 'WordPress'],
-    metrics: '3.5x Reading Duration'
+    tagline: 'Design, Development & Marketing Solutions',
+    description: 'Full-service digital transformation platform with expert website design, responsive development services, and tailored online marketing solutions.',
+    coverImage: '/images/projects/rgbwebtech.webp',
+    imageTheme: 'agency',
+    liveUrl: 'https://www.rgbwebtech.com',
+    tags: ['UI/UX Design', 'Front-End', 'SEO'],
+    metrics: 'Full-Stack Services'
   },
   {
     id: 'a1-true-jobs',
     title: 'A1 True Jobs',
     category: 'Front-End',
-    tagline: 'Recruitment & Job Search Portal',
-    description: 'Clean employment portal connecting job seekers with hiring companies through structured listings, location filters, and swift application forms.',
+    tagline: 'AI Tools for Jobseekers & Employers',
+    description: 'Smarter AI platform empowering jobseekers and employers with 106 focused hiring tools, instant AI resume builder, and streamlined career applications.',
+    coverImage: '/images/projects/a1truejobs.webp',
     imageTheme: 'job',
-    liveUrl: 'https://www.a1truejobs.com/?utm_source=chatgpt.com',
-    tags: ['Portal UX', 'Form Validation', 'Responsive'],
-    metrics: 'Fast 1-Click Apply'
+    liveUrl: 'https://www.a1truejobs.com',
+    tags: ['AI Career Tools', 'Resume Builder', 'Responsive'],
+    metrics: '106 AI Hiring Tools'
+  },
+  {
+    id: 'fitness-goal-4u',
+    title: 'Fitness Goal 4U',
+    category: 'Front-End',
+    tagline: 'Fitness Calculators & Wellness Tools',
+    description: 'Comprehensive fitness toolkit with 40 interactive calculators for body measurements, calorie estimation, nutrition tracking, cardio, and workout plans.',
+    coverImage: '/images/projects/fitnessgoal4u.webp',
+    imageTheme: 'mobile',
+    liveUrl: 'https://www.fitnessgoal4u.com',
+    tags: ['Fitness Toolkit', 'Calculators', 'Mobile-First'],
+    metrics: '40 Free Tools'
+  },
+  {
+    id: 'web-jeevan',
+    title: 'Web Jeevan',
+    category: 'Branding',
+    tagline: 'SaaS & Software Tools for Business',
+    description: 'Customer support, engagement, and marketing automation software suite designed to enhance communication, build customer loyalty, and scale business operations.',
+    coverImage: '/images/projects/webjeevan.webp',
+    imageTheme: 'saas',
+    liveUrl: 'https://www.webjeevan.com',
+    tags: ['SaaS Suite', 'Business Automation', 'Marketing'],
+    metrics: 'Business Growth Hub'
+  },
+  {
+    id: 'vedaayan',
+    title: 'Vedaayan',
+    category: 'Web Design',
+    tagline: 'Astrology, Horoscope & Planet Remedies',
+    description: 'Modern Vedic astrology and horoscope portal offering deep celestial insights, tarot interpretations, palmistry guides, and customized planetary remedies.',
+    coverImage: '/images/projects/vedaayan.webp',
+    imageTheme: 'editorial',
+    liveUrl: 'https://www.vedaayan.com',
+    tags: ['Daily Celestial Insights', 'Editorial', 'Astrology Portal'],
+    metrics: 'Daily Insights'
+  },
+  {
+    id: 'app-jeevan',
+    title: 'App Jeevan',
+    category: 'Front-End',
+    tagline: 'Mobile App Showcase & Digital Hub',
+    description: 'Modern application discovery platform with dynamic showcase cards, mobile prototype interactions, and fast asset delivery.',
+    coverImage: '/images/projects/appjeevan.webp',
+    imageTheme: 'mobile',
+    liveUrl: 'https://www.appjeevan.com',
+    tags: ['App Showcase', 'Front-End', 'Responsive'],
+    metrics: 'Cross-Device Ready'
+  },
+  {
+    id: 'arni-sun',
+    title: 'Arni Sun',
+    category: 'Web Design',
+    tagline: 'Corporate & Clean Energy Showcase',
+    description: 'Sustainable energy enterprise platform featuring structured service portfolios, quote inquiry funnels, and high-impact brand visual language.',
+    coverImage: '/images/projects/arnisun.webp',
+    imageTheme: 'agency',
+    liveUrl: 'https://www.arnisun.com',
+    tags: ['Corporate UI', 'Web Design', 'SEO'],
+    metrics: 'Enterprise Ready'
+  },
+  {
+    id: 'web-x-sky',
+    title: 'Web X Sky',
+    category: 'UI/UX',
+    tagline: 'Creative Digital Agency Platform',
+    description: 'Modern digital agency platform engineered with dynamic project showcases, client quote estimators, and high-contrast dark aesthetics.',
+    coverImage: '/images/projects/webxsky.webp',
+    imageTheme: 'portal',
+    liveUrl: 'https://www.webxsky.com',
+    tags: ['UI/UX Design', 'Front-End', 'Performance'],
+    metrics: 'Modern Dark UI'
+  },
+  {
+    id: 'app-sky-star',
+    title: 'App Sky Star',
+    category: 'UI/UX',
+    tagline: 'Mobile App Discovery & Studio',
+    description: 'Digital product studio showcase highlighting cross-platform application design, mobile prototype previews, and case studies.',
+    coverImage: '/images/projects/appskystar.webp',
+    imageTheme: 'mobile',
+    liveUrl: 'https://www.appskystar.com',
+    tags: ['App UI/UX', 'Figma', 'Prototyping'],
+    metrics: 'Interactive Demos'
+  },
+  {
+    id: 'digital-sky-star',
+    title: 'Digital Sky Star',
+    category: 'Branding',
+    tagline: 'Growth Marketing & Branding Portal',
+    description: 'Digital marketing & brand consultancy hub featuring campaign analytics matrices, modular service tiers, and conversion-optimized pages.',
+    coverImage: '/images/projects/digitalskystar.webp',
+    imageTheme: 'saas',
+    liveUrl: 'https://www.digitalskystar.com',
+    tags: ['Growth UX', 'Branding', 'Conversion Rate'],
+    metrics: 'High ROI Funnel'
+  },
+  {
+    id: 'tech-sky-star',
+    title: 'Tech Sky Star',
+    category: 'Front-End',
+    tagline: 'Enterprise Tech & IT Solutions Portal',
+    description: 'Enterprise IT solutions platform showcasing cloud infrastructure capabilities, tech stack catalogs, and consultation workflows.',
+    coverImage: '/images/projects/techskystar.webp',
+    imageTheme: 'saas',
+    liveUrl: 'https://www.techskystar.com',
+    tags: ['Enterprise UI', 'Front-End', 'Web Architecture'],
+    metrics: 'Enterprise Scalability'
+  },
+  {
+    id: 'web-sky-star',
+    title: 'Web Sky Star',
+    category: 'Web Design',
+    tagline: 'Web Studio & Creative Design Hub',
+    description: 'Creative web studio platform delivering bespoke design frameworks, responsive client showcases, and modern search engine optimization.',
+    coverImage: '/images/projects/webskystar.webp',
+    imageTheme: 'agency',
+    liveUrl: 'https://www.webskystar.com',
+    tags: ['Web Design', 'Responsive Layout', 'Technical SEO'],
+    metrics: 'SEO Optimized'
   }
 ];
 

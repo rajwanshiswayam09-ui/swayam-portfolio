@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Github, Linkedin, Twitter, Dribbble, Heart } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Twitter, Heart } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import profilePhoto from '../assets/images/swayam.jpg';
 
@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
         {/* Social Icons */}
         <div className="flex items-center gap-4 mb-10">
           <a
-            href="https://linkedin.com"
+            href={PERSONAL_INFO.socialLinks.linkedin}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -61,7 +61,7 @@ export const Footer: React.FC = () => {
             <Linkedin className="w-4 h-4" />
           </a>
           <a
-            href="https://github.com"
+            href={PERSONAL_INFO.socialLinks.github}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -70,16 +70,7 @@ export const Footer: React.FC = () => {
             <Github className="w-4 h-4" />
           </a>
           <a
-            href="https://dribbble.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Dribbble"
-            className="w-10 h-10 rounded-full border border-[#2A1454] bg-[#140b24] flex items-center justify-center text-[#8750F7] hover:text-white hover:border-[#8750F7] hover:bg-[#8750F7]/20 transition-all"
-          >
-            <Dribbble className="w-4 h-4" />
-          </a>
-          <a
-            href="https://twitter.com"
+            href={PERSONAL_INFO.socialLinks.twitter}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Twitter / X"
